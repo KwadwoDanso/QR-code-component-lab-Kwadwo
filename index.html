@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | QR code component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+    body{
+      background-color: lightblue;
+    }
+    .container{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: lightblue;
+    }
+
+    .vertical-rectangle{
+      width: 270px;
+      height: 430px;
+      background-color: white;
+      padding: 20px;
+      box-sizing: border-box;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      align-items: center;
+      text-align: center;
+    }
+
+    .content-group{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+    }
+    .qr-code{
+      width: 120px;
+      height: 120px;
+      object-fit: contain;
+    }
+    .content-top img{
+      max-width: 100%;
+      height: auto;
+      margin-bottom: 10px;
+    }
+
+    .bottom-text{
+      margin-top: auto;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+ 
+  <div class="container">
+    <div class="vertical-rectangle">
+      <b>Improve your front-end skills by building projects</b><br>
+        <img src="images/image-qr-code.png" class="qr-code" alt="QR Code">
+        <br><p class="bottom-text">Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+
+    </div>
+  </div>
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    Coded by <a href="#">Kwadwo</a>.
+  </div>
+</body>
+</html>
